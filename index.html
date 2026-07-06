@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aadhithya Prakash V | AI Research Engineer</title>
+    <!-- Tailwind CSS for rapid, responsive styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            400: '#60a5fa',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-300 font-sans antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-card border-b border-slate-700">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <span class="text-white font-bold text-xl tracking-wider">APV.</span>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#about" class="hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">About</a>
+                        <a href="#experience" class="hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Experience</a>
+                        <a href="#projects" class="hover:text-white transition px-3 py-2 rounded-md text-sm font-medium">Projects & Articles</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between min-h-[80vh]">
+        <div class="md:w-2/3">
+            <p class="text-brand-400 font-semibold tracking-wide uppercase mb-2">Hello, I am</p>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-4 leading-tight">
+                Aadhithya <br> Prakash V.
+            </h1>
+            <h2 class="text-2xl md:text-3xl text-slate-400 mb-6 font-light">
+                AI Research Engineer & ML Lead.
+            </h2>
+            <p class="text-lg mb-8 max-w-2xl leading-relaxed">
+                I build scalable AI systems, agentic LLM workflows, and deep learning vision pipelines. Bridging the gap between raw data and high-impact institutional intelligence.
+            </p>
+            <div class="flex space-x-6">
+                <a href="https://github.com/DD199427" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white transform hover:scale-110 transition text-3xl">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/i-am-aadhithya-prakash-v" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-[#0a66c2] transform hover:scale-110 transition text-3xl">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="mailto:aditya199427@gmail.com" class="text-slate-400 hover:text-brand-400 transform hover:scale-110 transition text-3xl">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Skills Section -->
+    <section id="about" class="py-20 bg-slate-800/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-white mb-10 flex items-center">
+                <span class="text-brand-400 mr-2">01.</span> About Me & Tech Stack
+            </h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <p class="mb-4 leading-relaxed">
+                        With an M.Tech in AI and ML, I specialize in Data Analytics, Statistical Modeling, and leading machine learning initiatives across healthcare, renewable energy, and enterprise automation.
+                    </p>
+                    <p class="leading-relaxed">
+                        My objective is to leverage my expertise in designing LLM agentic architectures and automated semantic pipelines within a global tech environment to build highly scalable, impactful AI systems.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-4 text-sm">
+                    <div class="bg-slate-800 p-4 rounded-lg shadow-inner">
+                        <h3 class="text-white font-semibold mb-2 border-b border-slate-600 pb-1">Gen AI & LLMs</h3>
+                        <ul class="space-y-1">
+                            <li><i class="fas fa-angle-right text-brand-400 mr-2"></i>OpenAI / Claude</li>
+                            <li><i class="fas fa-angle-right text-brand-400 mr-2"></i>LangChain / n8n</li>
+                            <li><i class="fas fa-angle-right text-brand-400 mr-2"></i>Agentic Workflows</li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-800 p-4 rounded-lg shadow-inner">
+                        <h3 class="text-white font-semibold mb-2 border-b border-slate-600 pb-1">Deep Learning</h3>
+                        <ul class="space-y-1">
+                            <li><i class="fas fa-angle-right text-brand-400 mr-2"></i>PyTorch</li>
+                            <li><i class="fas fa-angle-right text-brand-400 mr-2"></i>TensorFlow</li>
+                            <li><i class="fas fa-angle-right text-brand-400 mr-2"></i>DenseNet121</li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-800 p-4 rounded-lg shadow-inner">
+                        <h3 class="text-white font-semibold mb-2 border-b border-slate-600 pb-1">Cloud</h3>
+                        <ul class="space-y-1">
+                            <li><i class="fas fa-angle-right text-brand-400 mr-2"></i>AWS SageMaker</li>
+                            <li><i class="fas fa-angle-right text-brand-400 mr-2"></i>AWS Bedrock</li>
+                            <li><i class="fas fa-angle-right text-brand-400 mr-2"></i>Azure & Databricks</li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-800 p-4 rounded-lg shadow-inner">
+                        <h3 class="text-white font-semibold mb-2 border-b border-slate-600 pb-1">Languages & Data</h3>
+                        <ul class="space-y-1">
+                            <li><i class="fas fa-angle-right text-brand-400 mr-2"></i>Python / C++</li>
+                            <li><i class="fas fa-angle-right text-brand-400 mr-2"></i>SQL / Neo4j</li>
+                            <li><i class="fas fa-angle-right text-brand-400 mr-2"></i>Scikit-Learn</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-white mb-12 flex items-center">
+                <span class="text-brand-400 mr-2">02.</span> Professional Impact
+            </h2>
+
+            <!-- Job 1 -->
+            <div class="relative pl-8 md:pl-0 mb-12 group">
+                <div class="md:flex items-start justify-between">
+                    <div class="md:w-1/4 mb-2 md:mb-0 text-slate-400 font-mono text-sm mt-1">Feb 2024 — Present</div>
+                    <div class="md:w-3/4 glass-card p-6 rounded-xl hover:border-brand-500/50 transition duration-300">
+                        <h3 class="text-xl font-bold text-white">AI Research Engineer</h3>
+                        <p class="text-brand-400 font-medium mb-4">ExpansionJS (Remote)</p>
+                        <ul class="list-none space-y-3">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-brand-500 mt-1 mr-3 text-sm"></i>
+                                <span>Accelerated solar panel cost estimation workflows by <strong>40%</strong> by designing an automated semantic segmentation solution in PyTorch, replacing manual inspection.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-brand-500 mt-1 mr-3 text-sm"></i>
+                                <span>Overhauled time-taking operations tasks with LLM and Agentic-based workflows, reducing customer-facing turnaround time by <strong>60%</strong> for ops teams.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job 2 -->
+            <div class="relative pl-8 md:pl-0 mb-12 group">
+                <div class="md:flex items-start justify-between">
+                    <div class="md:w-1/4 mb-2 md:mb-0 text-slate-400 font-mono text-sm mt-1">Jun 2023 — Feb 2024</div>
+                    <div class="md:w-3/4 glass-card p-6 rounded-xl hover:border-brand-500/50 transition duration-300">
+                        <h3 class="text-xl font-bold text-white">Lead ML Engineer</h3>
+                        <p class="text-brand-400 font-medium mb-4">Siemens Healthineers</p>
+                        <ul class="list-none space-y-3">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-brand-500 mt-1 mr-3 text-sm"></i>
+                                <span>Spearheaded a medical-grade breast density classification pipeline utilizing DenseNet121, reducing radiologist evaluation time by <strong>80%</strong> through native lifecycle training and Azure deployment.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-brand-500 mt-1 mr-3 text-sm"></i>
+                                <span>Pioneered an end-to-end spine-assist perception engine using custom PyTorch object detection architectures, slashing manual validation labor.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Projects & Publications -->
+    <section id="projects" class="py-20 bg-slate-800/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-white mb-12 flex items-center">
+                <span class="text-brand-400 mr-2">03.</span> Code & Thought Leadership
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Code Projects -->
+                <div>
+                    <h3 class="text-2xl font-semibold text-white mb-6 border-b border-slate-700 pb-2">Key Projects</h3>
+                    <div class="space-y-6">
+                        <div class="bg-slate-800 p-6 rounded-xl hover:-translate-y-1 transition duration-300 shadow-lg">
+                            <h4 class="text-lg font-bold text-white mb-2">Space Travel Booking Gen AI App</h4>
+                            <p class="text-sm mb-4">A modern application combining a frontend interface with Python-based backend Generative AI workflows.</p>
+                            <a href="https://github.com/DD199427/space-travel-booking" target="_blank" class="text-brand-400 hover:text-brand-300 text-sm font-medium"><i class="fab fa-github mr-1"></i> View on GitHub &rarr;</a>
+                        </div>
+                        <div class="bg-slate-800 p-6 rounded-xl hover:-translate-y-1 transition duration-300 shadow-lg">
+                            <h4 class="text-lg font-bold text-white mb-2">Airbnb Topic Modeling (LDA & LSA)</h4>
+                            <p class="text-sm mb-4">Applied Latent Dirichlet Allocation and Latent Semantic Analysis to cluster high-volume user reviews and extract business inferences.</p>
+                            <a href="https://github.com/DD199427/Topic-Modeling" target="_blank" class="text-brand-400 hover:text-brand-300 text-sm font-medium"><i class="fab fa-github mr-1"></i> View on GitHub &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medium Articles -->
+                <div>
+                    <h3 class="text-2xl font-semibold text-white mb-6 border-b border-slate-700 pb-2">Medium Publications</h3>
+                    <p class="mb-6 text-sm">Sharing my insights on AI architectures, machine learning optimizations, and data engineering workflows.</p>
+                    
+                    <div class="space-y-4">
+                        <!-- REPLACE '#' WITH YOUR ACTUAL MEDIUM ARTICLE LINKS -->
+                        <a href="#" target="_blank" class="block glass-card p-5 rounded-xl hover:bg-slate-700 transition duration-300 border-l-4 border-l-brand-500 group">
+                            <h4 class="text-white font-medium group-hover:text-brand-400 transition">Medium Article Title 1</h4>
+                            <p class="text-xs text-slate-400 mt-2">Read on Medium <i class="fas fa-external-link-alt ml-1"></i></p>
+                        </a>
+                        
+                        <a href="#" target="_blank" class="block glass-card p-5 rounded-xl hover:bg-slate-700 transition duration-300 border-l-4 border-l-brand-500 group">
+                            <h4 class="text-white font-medium group-hover:text-brand-400 transition">Medium Article Title 2</h4>
+                            <p class="text-xs text-slate-400 mt-2">Read on Medium <i class="fas fa-external-link-alt ml-1"></i></p>
+                        </a>
+                        
+                        <a href="#" target="_blank" class="block glass-card p-5 rounded-xl hover:bg-slate-700 transition duration-300 border-l-4 border-l-brand-500 group">
+                            <h4 class="text-white font-medium group-hover:text-brand-400 transition">Medium Article Title 3</h4>
+                            <p class="text-xs text-slate-400 mt-2">Read on Medium <i class="fas fa-external-link-alt ml-1"></i></p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 text-center border-t border-slate-800">
+        <p class="text-sm text-slate-500">
+            Built by Aadhithya Prakash V. &copy; 2026
+        </p>
+    </footer>
+
+</body>
+</html>
